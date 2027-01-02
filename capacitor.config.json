@@ -1,1 +1,6 @@
 
+{
+  "appId": "com.etmishov.chesscheckers",
+  "appName": "Chess & Checkers",
+  "webDir": "www"
+}
